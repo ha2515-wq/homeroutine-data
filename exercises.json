@@ -6,7 +6,7 @@
     "description": "발을 어깨너비로 벌리고 의자에 앉듯이 엉덩이를 뒤로 빼며 내려갑니다. 무릎이 발끝보다 너무 나가지 않게 합니다.",
     "sets": 3,
     "reps": 15,
-    "img_src": "https://raw.githubusercontent.com/USER/homeroutine-data/main/squat.png"
+    "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/squat.png"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "description": "한 발을 앞으로 크게 내딛고 양 무릎이 90도가 될 때까지 내려갑니다. 양쪽 다리를 번갈아 합니다.",
     "sets": 3,
     "reps": 12,
-    "img_src": "https://raw.githubusercontent.com/USER/homeroutine-data/main/lunge.png"
+    "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/lunge.png"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "description": "손을 어깨너비보다 넓게 짚고 몸을 일직선으로 유지한 채 가슴이 바닥 가까이 갈 때까지 내려갑니다.",
     "sets": 3,
     "reps": 10,
-    "img_src": "https://raw.githubusercontent.com/USER/homeroutine-data/main/pushup.png"
+    "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/pushup.png"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "description": "무릎을 바닥에 대고 하는 푸시업입니다. 일반 푸시업이 힘들 때 먼저 연습하는 동작입니다.",
     "sets": 3,
     "reps": 12,
-    "img_src": "https://raw.githubusercontent.com/USER/homeroutine-data/main/knee_pushup.png"
+    "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/knee_pushup.png"
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "description": "팔꿈치를 어깨 아래에 두고 머리부터 발끝까지 일직선을 유지합니다. 횟수 대신 버텨낸 시간을 기록합니다.",
     "sets": 3,
     "reps": 30,
-    "img_src": "https://raw.githubusercontent.com/USER/homeroutine-data/main/plank.png"
+    "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/plank.png"
   },
   {
     "id": 6,

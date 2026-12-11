@@ -6,7 +6,7 @@
     "description": "발을 어깨너비로 벌리고 의자에 앉듯이 엉덩이를 뒤로 빼며 내려갑니다. 무릎이 발끝보다 너무 나가지 않게 합니다.",
     "sets": 3,
     "reps": 15,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/squat.png"
@@ -18,7 +18,7 @@
     "description": "한 발을 앞으로 크게 내딛고 양 무릎이 90도가 될 때까지 내려갑니다. 양쪽 다리를 번갈아 합니다.",
     "sets": 3,
     "reps": 12,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/lunge.png"
@@ -30,7 +30,7 @@
     "description": "손을 어깨너비보다 넓게 짚고 몸을 일직선으로 유지한 채 가슴이 바닥 가까이 갈 때까지 내려갑니다.",
     "sets": 3,
     "reps": 10,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/pushup.png"
@@ -42,7 +42,7 @@
     "description": "무릎을 바닥에 대고 하는 푸시업입니다. 일반 푸시업이 힘들 때 먼저 연습하는 동작입니다.",
     "sets": 3,
     "reps": 12,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/knee_pushup.png"
@@ -66,7 +66,7 @@
     "description": "누워서 무릎을 세우고 배에 힘을 주어 어깨가 바닥에서 떨어질 만큼만 상체를 들어 올립니다.",
     "sets": 3,
     "reps": 15,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/crunch.png"
@@ -78,7 +78,7 @@
     "description": "앉았다가 두 발을 뒤로 뻗어 엎드린 자세를 만든 뒤 다시 일어나 점프합니다.",
     "sets": 3,
     "reps": 8,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/burpee.png"
@@ -90,7 +90,7 @@
     "description": "제자리에서 뛰며 팔과 다리를 동시에 벌렸다 모읍니다. 운동 전 몸풀기로 좋습니다.",
     "sets": 3,
     "reps": 20,
-    "unit": "초",
+    "unit": "회",
     "minutes": 6,
     "kcal": 18,
     "img_src": "https://raw.githubusercontent.com/ha2515-wq/homeroutine-data/main/jumping_jack.png"
